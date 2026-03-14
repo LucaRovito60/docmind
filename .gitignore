@@ -1,0 +1,23 @@
+# Ambiente virtuale
+.venv/
+
+# Database ChromaDB (dati locali)
+data/chroma_db/
+data/uploads/
+
+# File ambiente
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# macOS
+.DS_Store
+
+# LM Studio
+*.gguf
+*.bin
